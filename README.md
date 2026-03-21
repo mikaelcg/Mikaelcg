@@ -15,13 +15,19 @@
 ### About Me
 
 ```typescript
-const mikael = {
-  role: "Senior Software Engineer @ RFA Labs",
-  location: "Curitiba, Brazil 🇧🇷",
-  experience: "6+ years shipping production code",
-  currentFocus: ["Full-Stack Development", "AI/ML Integration"],
-  interests: ["System Architecture", "Performance Optimization", "Developer Experience"],
-};
+class Mikael extends SeniorEngineer {
+  readonly location = "Curitiba, BR 🇧🇷";
+  readonly company  = "RFA Labs";
+  readonly yearsOfCode = 6;
+
+  get focus() {
+    return ["Full-stack fintech systems", "AI-powered automation"];
+  }
+
+  get philosophy() {
+    return "Great software is built by those who care about the people using it.";
+  }
+}
 ```
 
 - 🔨 Building robust financial tech solutions at **[RFA](https://www.rfa.ca/)**
