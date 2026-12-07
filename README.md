@@ -18,7 +18,7 @@
 const mikael = {
   role: "Senior Software Engineer @ RFA Labs",
   location: "Curitiba, Brazil 🇧🇷",
-  experience: "8+ years",
+  experience: "10+ years",
   currentFocus: ["Full-Stack Development", "AI Engineering"],
   exploring: ["LLMs", "Machine Learning", "Intelligent Automation"],
 };
